@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SpeedyFix — Car Repair Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#1b1614;          /* very dark brown/near-black */
+      --beige:#bfa988;       /* dark beige */
+      --muted-beige:#a98f6e; 
+      --accent:#6b2e8a;      /* deep purple */
+      --accent-2:#9154b8;    /* lighter purple */
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:Inter,system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(107,46,138,0.12), transparent),
+                  linear-gradient(180deg,var(--bg),#0f0c0b 60%);
+      color:var(--beige);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;align-items:center;justify-content:center;padding:36px;
+    }
+
+    .wrap{
+      text-align:center;max-width:980px;width:100%;
+      padding:48px;border-radius:22px;position:relative;
+      background: linear-gradient(180deg, rgba(191,169,136,0.06), rgba(27,22,20,0.02));
+      box-shadow: 0 8px 40px rgba(11,8,7,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      border: 1px solid rgba(191,169,136,0.08);
+    }
+
+    h1{
+      font-family:'Playfair Display', serif;
+      font-size:76px;line-height:0.95;margin-bottom:10px;
+      letter-spacing:0.6px;color:var(--beige);
+      text-shadow: 0 6px 30px rgba(107,46,138,0.12);
+    }
+
+    .subtitle{
+      color:var(--muted-beige);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px;font-size:13px;
+    }
+
+    .accent-line{
+      height:6px;width:160px;margin:18px auto;border-radius:999px;
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      box-shadow:0 6px 20px rgba(107,46,138,0.18);
+    }
+
+    .note{
+      color:rgba(191,169,136,0.88);font-size:15px;margin-top:18px;opacity:0.95
+    }
+
+    .shine{position:absolute;inset:0;border-radius:22px;pointer-events:none;mix-blend-mode:screen;opacity:0.08;background:
+      linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.18) 45%, rgba(255,255,255,0.06) 55%, transparent 100%);
+      transform:translateX(-40%);animation: glide 6s linear infinite;
+    }
+    @keyframes glide{from{transform:translateX(-40%)}to{transform:translateX(120%)}}
+
+    @media (max-width:520px){
+      h1{font-size:42px}
+      .wrap{padding:28px}
+      .accent-line{width:110px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main" aria-label="SpeedyFix Car Repair">
+    <div class="shine" aria-hidden="true"></div>
+    <div class="subtitle">your trusted car repair</div>
+    <h1>SpeedyFix</h1>
+    <div class="accent-line" aria-hidden="true"></div>
+    <div class="note">engine • brakes • maintenance</div>
+  </div>
+</body>
+</html>
+
